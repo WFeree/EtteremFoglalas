@@ -1,12 +1,146 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|d:\\programoz\u00E1s\\projects\\etteremfoglalas\\etterembackend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|d:\\programoz\u00E1s\\projects\\etteremfoglalas\\etterembackend\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|solutionrelative:models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|d:\\programoz\u00E1s\\projects\\etteremfoglalas\\etterembackend\\models\\restauranttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|solutionrelative:models\\restauranttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|d:\\programoz\u00E1s\\projects\\etteremfoglalas\\etterembackend\\models\\tablegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|solutionrelative:models\\tablegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|d:\\programoz\u00E1s\\projects\\etteremfoglalas\\etterembackend\\models\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|solutionrelative:models\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|d:\\programoz\u00E1s\\projects\\etteremfoglalas\\etterembackend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|d:\\programoz\u00E1s\\projects\\etteremfoglalas\\etterembackend\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741B8789-F25C-3F3D-A72A-A87AAF42C4A4}|EtteremBackend.csproj|solutionrelative:models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:12:05.102Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "Models\\Reservation.cs",
+              "ToolTip": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\Reservation.cs",
+              "RelativeToolTip": "Models\\Reservation.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA2wBcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T09:03:20.695Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RestaurantTable.cs",
+              "DocumentMoniker": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\RestaurantTable.cs",
+              "RelativeDocumentMoniker": "Models\\RestaurantTable.cs",
+              "ToolTip": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\RestaurantTable.cs",
+              "RelativeToolTip": "Models\\RestaurantTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T08:52:37.033Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\Guest.cs",
+              "RelativeDocumentMoniker": "Models\\Guest.cs",
+              "ToolTip": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\Guest.cs",
+              "RelativeToolTip": "Models\\Guest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:56:33.03Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:54:01.638Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TableGroup.cs",
+              "DocumentMoniker": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\TableGroup.cs",
+              "RelativeDocumentMoniker": "Models\\TableGroup.cs",
+              "ToolTip": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\TableGroup.cs",
+              "RelativeToolTip": "Models\\TableGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:04:30.427Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Section.cs",
+              "DocumentMoniker": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\Section.cs",
+              "RelativeDocumentMoniker": "Models\\Section.cs",
+              "ToolTip": "D:\\Programoz\u00E1s\\PROJECTS\\EtteremFoglalas\\EtteremBackend\\Models\\Section.cs",
+              "RelativeToolTip": "Models\\Section.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:48:46.902Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
